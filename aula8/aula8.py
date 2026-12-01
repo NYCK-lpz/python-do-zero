@@ -29,7 +29,7 @@ Basta uma das condições ser verdadeira.
 
 not — NÃO
 
-Inverte o resultado:
+nverte o resultado:
 
 tem_ingresso = False
 
